@@ -15,6 +15,6 @@ sudo apt-get -f install`
     [Network\Proxy]
 
 * lignes à modifier :
-    ProxyType=Secure
-    ProxyHost=172.16.XXX.254
-    ProxyPort=3128
+`    ProxyType=Secure`
+    `ProxyHost=172.16.XXX.254`
+    `ProxyPort=3128`
