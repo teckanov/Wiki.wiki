@@ -1,10 +1,10 @@
 
-* Télécharger la dernière version de Citrix Receiver
-[https://www.citrix.fr/downloads/citrix-receiver/linux/receiver-for-linux-latest.html](https://www.citrix.fr/downloads/citrix-receiver/linux/receiver-for-linux-latest.html)
+* Télécharger la dernière version de Citrix Receiver  
+[https://www.citrix.fr/downloads/citrix-receiver/linux/receiver-for-linux-latest.html](https://www.citrix.fr/downloads/citrix-receiver/linux/receiver-for-linux-latest.html)  
 Debian Packages > Web Package > Receiver for Linux Web client (x86)
-* Ouvrer un terminal
+* Ouvrer un terminal  
 
-`sudo dpkg -i icaclientWeb_*_i386
+`sudo dpkg -i icaclientWeb_*_i386  
 sudo apt-get -f install`
 
 1. 
@@ -15,6 +15,6 @@ sudo apt-get -f install`
     [Network\Proxy]
 
 * lignes à modifier :
-`    ProxyType=Secure
-    ProxyHost=172.16.XXX.254
+    ProxyType=Secure  
+    ProxyHost=172.16.XXX.254  
     ProxyPort=3128`
