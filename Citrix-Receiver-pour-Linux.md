@@ -4,5 +4,4 @@ Debian Packages > Web Package > Receiver for Linux Web client (x86)
 * Ouvrer un terminal
 
 `sudo dpkg -i icaclientWeb_*_i386
-
 sudo apt-get -f install`
