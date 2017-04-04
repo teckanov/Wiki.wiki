@@ -9,12 +9,12 @@ sudo apt-get -f install`
 
 1. 
 * dans le fichier :
-`/opt/Citrix/ICAClient/config/All_Regions.ini`
+    /opt/Citrix/ICAClient/config/All_Regions.ini
 
 * dans la section :
-`[Network\Proxy]`
+    [Network\Proxy]
 
 * lignes à modifier :
-`ProxyType=Secure`
-`ProxyHost=172.16.XXX.254`
-`ProxyPort=3128`
+    ProxyType=Secure
+    ProxyHost=172.16.XXX.254
+    ProxyPort=3128
