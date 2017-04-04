@@ -16,5 +16,5 @@ Debian Packages > Web Package > Receiver for Linux Web client (x86)
 
 * lignes à modifier :  
     ProxyType=Secure  
-    ProxyHost=172.16.XXX.254  
+    ProxyHost=172.16.xxx.254  
     ProxyPort=3128  
